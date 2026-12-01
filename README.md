@@ -14,37 +14,39 @@ Use this project as a reference for common card-related scenarios in Kanban boar
 - Selection modes (single/multiple)
 - Drag-and-drop behavior and ordering
 
-## Getting Started
-
-### Prerequisites
+## Prerequisites
 
 * [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-### Clone the repository
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`WorkingWithCards.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `WorkingWithCards.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-git clone https://github.com/SyncfusionExamples/how-to-work-with-blazor-kanban-cards.git
-cd how-to-work-with-blazor-kanban-cards
+dotnet restore
 ```
 
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+* Run the application:
 
 ```bash
-# Restore dependencies
-dotnet restore
-
-# Run the project
 dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## References
 
